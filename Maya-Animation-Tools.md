@@ -11,6 +11,7 @@ This animation shelf contains only the essential tools for animation newcomers i
 * _Left click_ - opens the browser with the documentation of the shelf (this page).
 * _Right click_ 
   * Set Animation Environment - Sets the animation environment (auto keyframe, 24 fps playback, unlimited undo, manipulator size, frame rate, gimbal rotation, world translation, special and breakdown keyframe colors, time-slider height and default hotkeys)
+  * Restore Environment - Restores deleted shelves, unloaded plugins and settings to Maya defaults
   * Default Hotkeys
     * **_o_** - Open Outliner
     * **_a_** - Open Attribute Editor
@@ -30,7 +31,6 @@ This animation shelf contains only the essential tools for animation newcomers i
     * **_shift + s_** - Breakdown keyframe
     * **_alt + i_** - Open Script Editor
   * Reset Hotkeys - Resets the hotkeys to Maya defaults
-  * Restore Environment - Restores deleted shelves, unloaded plugins and settings to Maya defaults
 
 ### ![animShow](https://github.com/artineering-io/maya-anim-coop/blob/main/icons/coop_animShow.png) • Show
 * _Left click_ - shows only the elements necessary for animation on the viewport (nurbs curves/surfaces, polygons, motion trails and grease pencil)
