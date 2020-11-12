@@ -2,9 +2,11 @@
 
 > This repository contains a set of open source tools meant to ease the animation workflows of students and professionals alike.
 
+_Tested with Maya 2018-2020_
+
 ---
 # Releases
-## **First semester animation shelf**  
+## **[First semester animation shelf](https://github.com/artineering-io/maya-anim-coop/releases/latest)**  
 This animation shelf contains only the essential tools for animation newcomers in Maya. It provides tools to add shortcuts, remove unnecessary shelves (also restore them) and use Maya only for the purpose of animation. No fancy pose libraries or utilities to automate animation are provided to encourage the learning process.
 
 ### ![animInfo](https://github.com/artineering-io/maya-anim-coop/blob/main/icons/coop_animInfo.png) • Info
@@ -63,6 +65,12 @@ This animation shelf contains only the essential tools for animation newcomers i
 * _Left click_ - Pop's up the shelf into its own window, allowing you to use other shelves without switching
 
 ---
+## Installation
+1. Download the [anim_shelf_2020.zip](https://github.com/artineering-io/maya-anim-coop/releases/latest)
+2. Extract the files into any directory (keep the same folder structure)
+3. Drag and drop the _install.mel_ file onto the viewport
+4. Restart Maya and you should see the _anim_ shelf appear
+
 ## Report a bug or issue
 Please use GitHub's [Issue tracker](https://github.com/artineering-io/maya-anim-coop/issues) and submit a new issue to help us tackle it down.
 
