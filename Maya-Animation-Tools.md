@@ -30,7 +30,7 @@ This animation shelf contains only the essential tools for animation newcomers i
     * **_shift + s_** - Breakdown keyframe
     * **_alt + i_** - Open Script Editor
   * Reset Hotkeys - Resets the hotkeys to Maya defaults
-  * Restore Shelves - Resets the display of shelves to Maya defaults
+  * Restore Environment - Restores deleted shelves, unloaded plugins and settings to Maya defaults
 
 ### ![animShow](https://github.com/artineering-io/maya-anim-coop/blob/main/icons/coop_animShow.png) • Show
 * _Left click_ - shows only the elements necessary for animation on the viewport (nurbs curves/surfaces, polygons, motion trails and grease pencil)
